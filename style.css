@@ -1,0 +1,136 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #2a293a;
+    border-bottom: 1px solid #ddd;
+}
+.logo {
+    font-size: 24px;
+    color: white;
+    text-decoration: none;
+    font-family: sans-serif;
+}
+.menu-superior {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: white;
+    text-decoration: none;
+    font-family: sans-serif;
+    font-size: 24px;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+.menu-superior li {
+    margin: 0 15px;
+}:any-link {
+    text-decoration: none;
+    font-family: sans-serif;
+    color: white;
+}
+
+footer {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    padding: 10px 20px;
+    background-color: #2a293a;
+    border-bottom: 1px solid #ddd;
+}
+footer p {
+    color: white;
+    font-size: 24px;
+    font-family: sans-serif;
+    margin: auto;
+}
+.main-container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    gap: 20px;
+}
+.menu-lateral {
+    flex: 1;
+    max-width: 200px;
+    background-color: #373357;
+    padding: 20px;
+    min-width: 250px;
+    height: 250px;
+    align-items: start;
+}
+.menu-lateral ul {
+    padding: 10px;
+    color:white;
+}
+.conteudo {
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(226, 229, 231);
+    padding: 20px;
+    height: 250px;
+    gap: 20px;
+}
+.conteudo h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+.conteudo p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+.cards {
+    flex: 3;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+.card {
+    background-color: rgb(79, 134, 216);
+    text-align: center;
+    color: white;
+    font-size: 20px;
+    border-radius: 8px;
+    height: 55px;
+    padding: 10px;
+    width: calc(33.333% - 40px);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s;
+}
+.publicidade {
+    flex: 1;
+    max-width: 200px;
+    padding: 20px;
+    min-width: 250px;
+    height: 250px;
+    align-items: start;
+}
+.ad {
+    background-color: rgb(221, 58, 58);
+    text-align: center;
+    color: white;
+    font-size: 20px;
+    border-radius: 8px;
+    height: 55px;
+    margin-bottom: 20px;
+    padding: 10px;
+    width: 100%;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s;
+}
